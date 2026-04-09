@@ -1,0 +1,16 @@
+{
+  "name": "mini-message-board",
+  "version": "1.0.0",
+  "description": "A simple mini message board using Express and EJS",
+  "license": "ISC",
+  "author": "Romelio Teodoro <https://github.com/melio0504>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1"
+  }
+}
