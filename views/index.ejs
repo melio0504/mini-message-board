@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <style>
+      body {
+        font-family: Georgia, 'Times New Roman', serif;
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      li {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .meta {
+        color: #666;
+        font-size: 0.9rem;
+      }
+      
+      a {
+        margin-right: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    <p><a href="/new">Create a new message</a></p>
+
+    <ul>
+      <% messages.forEach((message, index) => { %>
+      <li>
+        <strong><%= message.user %></strong>
+        <p><%= message.text %></p>
+        <p class="meta">Added: <%= message.added.toLocaleString() %></p>
+        <a href="/messages/<%= index %>">Open</a>
+      </li>
+      <% }) %>
+    </ul>
+  </body>
+</html>
