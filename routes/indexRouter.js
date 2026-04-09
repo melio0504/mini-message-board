@@ -24,4 +24,8 @@ indexRouter.get('/', (req, res) => {
   res.render('index', { title: 'Mini Message Board', messages });
 });
 
+indexRouter.get('/new', (req, res) => {
+  res.render('form', { title: 'New Message' });
+});
+
 module.exports = indexRouter;
